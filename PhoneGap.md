@@ -5,3 +5,7 @@ PhoneGap is a free and open source framework that allows you to create mobile ap
 
 Integrating with Mapbox.js  
 [MapGap](https://github.com/bsudekum/MapGap)
+
+
+####[Mapbox Driving Directions](https://www.mapbox.com/mapbox.js/example/v1.0.0/mapbox-directions/)
+Here is an example of adding two points to a map and returning directions.  I am currently unable to get the directions to load when trying to implement into our application 
