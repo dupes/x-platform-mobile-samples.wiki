@@ -8,4 +8,6 @@ Integrating with Mapbox.js
 
 
 ####[Mapbox Driving Directions](https://www.mapbox.com/mapbox.js/example/v1.0.0/mapbox-directions/)
-Here is an example of adding two points to a map and returning directions.  I am currently unable to get the directions to load when trying to implement into our application 
+Here is an example of adding two points to a map and returning directions.  I am currently unable to get the directions to load when trying to implement into our application.  Has to be a way to load the mapbox-directions.js into our app.
+
+#####[Add Tooltips](https://www.mapbox.com/guides/markers/#adding-tooltips)
